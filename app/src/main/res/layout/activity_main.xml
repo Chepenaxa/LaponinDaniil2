@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editFio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите ФИО"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <EditText
+        android:id="@+id/editGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите группу"
+        app:layout_constraintTop_toBottomOf="@id/editFio"/>
+
+    <EditText
+        android:id="@+id/editAge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите возраст"
+        app:layout_constraintTop_toBottomOf="@id/editGroup"/>
+
+    <EditText
+        android:id="@+id/editGrade"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Желаемая оценка"
+        app:layout_constraintTop_toBottomOf="@id/editAge"/>
+
+    <Button
+        android:id="@+id/btnProgrammatic"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Перейти (Java)"
+        app:layout_constraintTop_toBottomOf="@id/editGrade"/>
+
+    <Button
+        android:id="@+id/btnDeclarative"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Перейти (XML)"
+        android:onClick="onDeclarativeButtonClick"
+        app:layout_constraintTop_toBottomOf="@id/btnProgrammatic"/>
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/ic_launcher_background"
+        app:layout_constraintTop_toBottomOf="@id/btnDeclarative"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
